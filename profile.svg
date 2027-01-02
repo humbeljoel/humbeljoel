@@ -1,6 +1,6 @@
-<svg data-tokens="110784087384" xmlns="http://www.w3.org/2000/svg" width="980" height="622" viewBox="0 0 980 622" role="img" aria-labelledby="title desc">
+<svg data-tokens="111313812054" xmlns="http://www.w3.org/2000/svg" width="980" height="622" viewBox="0 0 980 622" role="img" aria-labelledby="title desc">
 <title id="title">humbeljoel — GitHub profile</title>
-<desc id="desc">Software Engineer. Commits, peak hours and weekly bars count my commits on the default branches of my own repositories, excluding forks, from 2026-01-01 to 2026-12-31 in Zurich time. Hourly bars run from midnight to 23:00 in Zurich time. Blue marks the busiest two-hour window. Languages show the top three average byte shares, weighting each repository with detected code equally. Lines of code cover the full history of those branches. AI usage counts lifetime tokens in Codex.</desc>
+<desc id="desc">Software Engineer. Commits, peak hours and weekly bars count my commits on the default branches of my own repositories, excluding forks, from 2026-01-02 to 2027-01-01 in Zurich time. Hourly bars run from midnight to 23:00 in Zurich time. Blue marks the busiest two-hour window. Languages show the top three average byte shares, weighting each repository with detected code equally. Lines of code cover the full history of those branches. AI usage counts lifetime tokens in Codex.</desc>
 <style>
           svg { --bg:#fff; --border:#d1d9e0; --fg:#1f2328; --blue:#0969da; --green:#1a7f37;
                 --red:#d1242f; --art:#59636e; --soft:#78838e; --strong:#35404c }
@@ -130,18 +130,18 @@
 <text x="0" y="52" font-size="15" xml:space="preserve"><tspan fill="var(--blue)">humbeljoel@github</tspan></text>
 <text x="0" y="88" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Role: </tspan><tspan fill="var(--border)">......................................... </tspan><tspan fill="var(--fg)">Software Engineer</tspan></text>
 <text x="0" y="114" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Company: </tspan><tspan fill="var(--border)">........................................ </tspan><tspan fill="var(--fg)">Hayloft-IT GmbH</tspan></text>
-<text x="0" y="140" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Uptime: </tspan><tspan fill="var(--border)">.................... </tspan><tspan fill="var(--fg)">10 years, 5 months &amp; 0 days @hayloft</tspan></text>
+<text x="0" y="140" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Uptime: </tspan><tspan fill="var(--border)">..................... </tspan><tspan fill="var(--fg)">10 years, 5 months &amp; 1 day @hayloft</tspan></text>
 <text x="0" y="166" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Focus: </tspan><tspan fill="var(--border)">....................... </tspan><tspan fill="var(--fg)">WordPress, WooCommerce &amp; Gutenberg</tspan></text>
 <text x="0" y="192" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Stack: </tspan><tspan fill="var(--border)">...................... </tspan><tspan fill="var(--fg)">Vanilla PHP, JavaScript, HTML &amp; CSS</tspan></text>
 <text x="0" y="218" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">IDE: </tspan><tspan fill="var(--border)">.................................. </tspan><tspan fill="var(--fg)">PhpStorm, Codex &amp; T3 Code</tspan></text>
-<text x="0" y="244" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">AI usage: </tspan><tspan fill="var(--border)">................................ </tspan><tspan fill="var(--fg)">110,784,087,384 tokens</tspan></text>
+<text x="0" y="244" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">AI usage: </tspan><tspan fill="var(--border)">................................ </tspan><tspan fill="var(--fg)">111,313,812,054 tokens</tspan></text>
 <text x="0" y="282" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">─ Contact </tspan></text>
 <line x1="10ch" x2="65ch" y1="278" y2="278" stroke="var(--border)"/>
 <text x="0" y="310" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Web: </tspan><tspan fill="var(--border)">.............................................. </tspan><tspan fill="var(--fg)">hayloft-it.ch</tspan></text>
 <text x="0" y="335" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">LinkedIn: </tspan><tspan fill="var(--border)">......................................... </tspan><tspan fill="var(--fg)">in/humbeljoel</tspan></text>
 <text x="0" y="373" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">─ GitHub Statistics </tspan></text>
 <line x1="20ch" x2="65ch" y1="369" y2="369" stroke="var(--border)"/>
-<text x="0" y="401" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Days on GitHub: </tspan><tspan fill="var(--border)">........................................... </tspan><tspan fill="var(--fg)">3,329</tspan></text>
+<text x="0" y="401" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Days on GitHub: </tspan><tspan fill="var(--border)">........................................... </tspan><tspan fill="var(--fg)">3,330</tspan></text>
 <text x="0" y="427" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Peak hours: </tspan><tspan fill="var(--border)">                                          </tspan><tspan fill="var(--fg)">21:00–23:00</tspan></text>
 <rect x="12.5ch" y="421.76" width="1.05ch" height="7.24" rx="1.5" fill="var(--border)" opacity="1"><title>00:00 · Commits: 178</title></rect>
 <rect x="14.2ch" y="426.36" width="1.05ch" height="2.64" rx="1.5" fill="var(--border)" opacity="1"><title>01:00 · Commits: 65</title></rect>
@@ -151,14 +151,14 @@
 <rect x="21.0ch" y="427.65" width="1.05ch" height="1.35" rx="1.5" fill="var(--border)" opacity="1"><title>05:00 · Commits: 27</title></rect>
 <rect x="22.7ch" y="427.01" width="1.05ch" height="1.99" rx="1.5" fill="var(--border)" opacity="1"><title>06:00 · Commits: 49</title></rect>
 <rect x="24.4ch" y="423.39" width="1.05ch" height="5.61" rx="1.5" fill="var(--border)" opacity="1"><title>07:00 · Commits: 138</title></rect>
-<rect x="26.1ch" y="424.89" width="1.05ch" height="4.11" rx="1.5" fill="var(--border)" opacity="1"><title>08:00 · Commits: 101</title></rect>
+<rect x="26.1ch" y="424.49" width="1.05ch" height="4.51" rx="1.5" fill="var(--border)" opacity="1"><title>08:00 · Commits: 111</title></rect>
 <rect x="27.8ch" y="425.06" width="1.05ch" height="3.94" rx="1.5" fill="var(--border)" opacity="1"><title>09:00 · Commits: 97</title></rect>
-<rect x="29.5ch" y="423.88" width="1.05ch" height="5.12" rx="1.5" fill="var(--border)" opacity="1"><title>10:00 · Commits: 126</title></rect>
-<rect x="31.2ch" y="422.41" width="1.05ch" height="6.59" rx="1.5" fill="var(--border)" opacity="1"><title>11:00 · Commits: 162</title></rect>
-<rect x="32.9ch" y="422.05" width="1.05ch" height="6.95" rx="1.5" fill="var(--border)" opacity="1"><title>12:00 · Commits: 171</title></rect>
-<rect x="34.6ch" y="414.77" width="1.05ch" height="14.23" rx="1.5" fill="var(--border)" opacity="1"><title>13:00 · Commits: 350</title></rect>
-<rect x="36.3ch" y="418.51" width="1.05ch" height="10.49" rx="1.5" fill="var(--border)" opacity="1"><title>14:00 · Commits: 258</title></rect>
-<rect x="38.0ch" y="420.54" width="1.05ch" height="8.46" rx="1.5" fill="var(--border)" opacity="1"><title>15:00 · Commits: 208</title></rect>
+<rect x="29.5ch" y="423.76" width="1.05ch" height="5.24" rx="1.5" fill="var(--border)" opacity="1"><title>10:00 · Commits: 129</title></rect>
+<rect x="31.2ch" y="422.37" width="1.05ch" height="6.63" rx="1.5" fill="var(--border)" opacity="1"><title>11:00 · Commits: 163</title></rect>
+<rect x="32.9ch" y="420.95" width="1.05ch" height="8.05" rx="1.5" fill="var(--border)" opacity="1"><title>12:00 · Commits: 198</title></rect>
+<rect x="34.6ch" y="414.16" width="1.05ch" height="14.84" rx="1.5" fill="var(--border)" opacity="1"><title>13:00 · Commits: 365</title></rect>
+<rect x="36.3ch" y="418.47" width="1.05ch" height="10.53" rx="1.5" fill="var(--border)" opacity="1"><title>14:00 · Commits: 259</title></rect>
+<rect x="38.0ch" y="420.30" width="1.05ch" height="8.70" rx="1.5" fill="var(--border)" opacity="1"><title>15:00 · Commits: 214</title></rect>
 <rect x="39.7ch" y="419.28" width="1.05ch" height="9.72" rx="1.5" fill="var(--border)" opacity="1"><title>16:00 · Commits: 239</title></rect>
 <rect x="41.4ch" y="419.61" width="1.05ch" height="9.39" rx="1.5" fill="var(--border)" opacity="1"><title>17:00 · Commits: 231</title></rect>
 <rect x="43.1ch" y="420.30" width="1.05ch" height="8.70" rx="1.5" fill="var(--border)" opacity="1"><title>18:00 · Commits: 214</title></rect>
@@ -167,10 +167,10 @@
 <rect x="48.2ch" y="414.85" width="1.05ch" height="14.15" rx="1.5" fill="var(--blue)" opacity="1"><title>21:00 · Commits: 348</title></rect>
 <rect x="49.9ch" y="414.00" width="1.05ch" height="15.00" rx="1.5" fill="var(--blue)" opacity="1"><title>22:00 · Commits: 369</title></rect>
 <rect x="51.6ch" y="420.50" width="1.05ch" height="8.50" rx="1.5" fill="var(--border)" opacity="1"><title>23:00 · Commits: 209</title></rect>
-<text x="0" y="453" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Commits: </tspan><tspan fill="var(--border)">.................................................. </tspan><tspan fill="var(--fg)">4,026</tspan></text>
+<text x="0" y="453" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Commits: </tspan><tspan fill="var(--border)">.................................................. </tspan><tspan fill="var(--fg)">4,089</tspan></text>
 <text x="0" y="479" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Repositories: </tspan><tspan fill="var(--border)">................................................ </tspan><tspan fill="var(--fg)">35</tspan></text>
-<text x="0" y="505" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Languages: </tspan><tspan fill="var(--border)">.............. </tspan><tspan fill="var(--fg)">PHP</tspan><tspan fill="var(--border)"> (</tspan><tspan fill="var(--art)">73%</tspan><tspan fill="var(--border)">)</tspan><tspan fill="var(--border)">, </tspan><tspan fill="var(--fg)">SCSS</tspan><tspan fill="var(--border)"> (</tspan><tspan fill="var(--art)">11%</tspan><tspan fill="var(--border)">)</tspan><tspan fill="var(--border)"> &amp; </tspan><tspan fill="var(--fg)">JavaScript</tspan><tspan fill="var(--border)"> (</tspan><tspan fill="var(--art)">7%</tspan><tspan fill="var(--border)">)</tspan></text>
-<text x="0" y="531" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Lines of code: </tspan><tspan fill="var(--border)">................. </tspan><tspan fill="var(--fg)">456,961 </tspan><tspan fill="var(--border)">(</tspan><tspan fill="var(--green)">+5,909,201</tspan><tspan fill="var(--border)">, </tspan><tspan fill="var(--red)">−5,452,240</tspan><tspan fill="var(--border)">)</tspan></text>
+<text x="0" y="505" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Languages: </tspan><tspan fill="var(--border)">............. </tspan><tspan fill="var(--fg)">PHP</tspan><tspan fill="var(--border)"> (</tspan><tspan fill="var(--art)">68%</tspan><tspan fill="var(--border)">)</tspan><tspan fill="var(--border)">, </tspan><tspan fill="var(--fg)">JavaScript</tspan><tspan fill="var(--border)"> (</tspan><tspan fill="var(--art)">13%</tspan><tspan fill="var(--border)">)</tspan><tspan fill="var(--border)"> &amp; </tspan><tspan fill="var(--fg)">SCSS</tspan><tspan fill="var(--border)"> (</tspan><tspan fill="var(--art)">11%</tspan><tspan fill="var(--border)">)</tspan></text>
+<text x="0" y="531" font-size="13" xml:space="preserve"><tspan fill="var(--blue)">Lines of code: </tspan><tspan fill="var(--border)">................. </tspan><tspan fill="var(--fg)">458,095 </tspan><tspan fill="var(--border)">(</tspan><tspan fill="var(--green)">+5,911,159</tspan><tspan fill="var(--border)">, </tspan><tspan fill="var(--red)">−5,453,064</tspan><tspan fill="var(--border)">)</tspan></text>
 <rect x="0.000ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--border)"><title>Week of 2025-12-29: 0 commits</title></rect>
 <rect x="1.234ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--border)"><title>Week of 2026-01-05: 0 commits</title></rect>
 <rect x="2.468ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--border)"><title>Week of 2026-01-12: 0 commits</title></rect>
@@ -189,41 +189,41 @@
 <rect x="18.509ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--border)"><title>Week of 2026-04-13: 0 commits</title></rect>
 <rect x="19.743ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--border)"><title>Week of 2026-04-20: 0 commits</title></rect>
 <rect x="20.977ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-04-27: 2 commits</title></rect>
-<rect x="22.211ch" y="575.35" width="0.834ch" height="3.65" rx="1" fill="var(--green)"><title>Week of 2026-05-04: 75 commits</title></rect>
+<rect x="22.211ch" y="575.39" width="0.834ch" height="3.61" rx="1" fill="var(--green)"><title>Week of 2026-05-04: 75 commits</title></rect>
 <rect x="23.445ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-05-11: 2 commits</title></rect>
-<rect x="24.679ch" y="573.26" width="0.834ch" height="5.74" rx="1" fill="var(--green)"><title>Week of 2026-05-18: 118 commits</title></rect>
-<rect x="25.913ch" y="569.12" width="0.834ch" height="9.88" rx="1" fill="var(--green)"><title>Week of 2026-05-25: 203 commits</title></rect>
-<rect x="27.147ch" y="570.82" width="0.834ch" height="8.18" rx="1" fill="var(--green)"><title>Week of 2026-06-01: 168 commits</title></rect>
-<rect x="28.381ch" y="575.93" width="0.834ch" height="3.07" rx="1" fill="var(--green)"><title>Week of 2026-06-08: 63 commits</title></rect>
-<rect x="29.615ch" y="574.03" width="0.834ch" height="4.97" rx="1" fill="var(--green)"><title>Week of 2026-06-15: 102 commits</title></rect>
-<rect x="30.849ch" y="575.54" width="0.834ch" height="3.46" rx="1" fill="var(--green)"><title>Week of 2026-06-22: 71 commits</title></rect>
+<rect x="24.679ch" y="573.31" width="0.834ch" height="5.69" rx="1" fill="var(--green)"><title>Week of 2026-05-18: 118 commits</title></rect>
+<rect x="25.913ch" y="569.22" width="0.834ch" height="9.78" rx="1" fill="var(--green)"><title>Week of 2026-05-25: 203 commits</title></rect>
+<rect x="27.147ch" y="570.90" width="0.834ch" height="8.10" rx="1" fill="var(--green)"><title>Week of 2026-06-01: 168 commits</title></rect>
+<rect x="28.381ch" y="575.96" width="0.834ch" height="3.04" rx="1" fill="var(--green)"><title>Week of 2026-06-08: 63 commits</title></rect>
+<rect x="29.615ch" y="574.08" width="0.834ch" height="4.92" rx="1" fill="var(--green)"><title>Week of 2026-06-15: 102 commits</title></rect>
+<rect x="30.849ch" y="575.58" width="0.834ch" height="3.42" rx="1" fill="var(--green)"><title>Week of 2026-06-22: 71 commits</title></rect>
 <rect x="32.083ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--border)"><title>Week of 2026-06-29: 0 commits</title></rect>
-<rect x="33.317ch" y="567.75" width="0.834ch" height="11.25" rx="1" fill="var(--green)"><title>Week of 2026-07-06: 231 commits</title></rect>
-<rect x="34.551ch" y="573.55" width="0.834ch" height="5.45" rx="1" fill="var(--green)"><title>Week of 2026-07-13: 112 commits</title></rect>
-<rect x="35.785ch" y="575.25" width="0.834ch" height="3.75" rx="1" fill="var(--green)"><title>Week of 2026-07-20: 77 commits</title></rect>
-<rect x="37.019ch" y="574.47" width="0.834ch" height="4.53" rx="1" fill="var(--green)"><title>Week of 2026-07-27: 93 commits</title></rect>
-<rect x="38.253ch" y="568.68" width="0.834ch" height="10.32" rx="1" fill="var(--green)"><title>Week of 2026-08-03: 212 commits</title></rect>
+<rect x="33.317ch" y="567.87" width="0.834ch" height="11.13" rx="1" fill="var(--green)"><title>Week of 2026-07-06: 231 commits</title></rect>
+<rect x="34.551ch" y="573.60" width="0.834ch" height="5.40" rx="1" fill="var(--green)"><title>Week of 2026-07-13: 112 commits</title></rect>
+<rect x="35.785ch" y="575.29" width="0.834ch" height="3.71" rx="1" fill="var(--green)"><title>Week of 2026-07-20: 77 commits</title></rect>
+<rect x="37.019ch" y="574.52" width="0.834ch" height="4.48" rx="1" fill="var(--green)"><title>Week of 2026-07-27: 93 commits</title></rect>
+<rect x="38.253ch" y="568.78" width="0.834ch" height="10.22" rx="1" fill="var(--green)"><title>Week of 2026-08-03: 212 commits</title></rect>
 <rect x="39.487ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-08-10: 10 commits</title></rect>
-<rect x="40.721ch" y="576.37" width="0.834ch" height="2.63" rx="1" fill="var(--green)"><title>Week of 2026-08-17: 54 commits</title></rect>
-<rect x="41.955ch" y="555.00" width="0.834ch" height="24.00" rx="1" fill="var(--green)"><title>Week of 2026-08-24: 493 commits</title></rect>
-<rect x="43.189ch" y="574.28" width="0.834ch" height="4.72" rx="1" fill="var(--green)"><title>Week of 2026-08-31: 97 commits</title></rect>
-<rect x="44.423ch" y="576.32" width="0.834ch" height="2.68" rx="1" fill="var(--green)"><title>Week of 2026-09-07: 55 commits</title></rect>
-<rect x="45.657ch" y="576.86" width="0.834ch" height="2.14" rx="1" fill="var(--green)"><title>Week of 2026-09-14: 44 commits</title></rect>
+<rect x="40.721ch" y="576.40" width="0.834ch" height="2.60" rx="1" fill="var(--green)"><title>Week of 2026-08-17: 54 commits</title></rect>
+<rect x="41.955ch" y="555.24" width="0.834ch" height="23.76" rx="1" fill="var(--green)"><title>Week of 2026-08-24: 493 commits</title></rect>
+<rect x="43.189ch" y="574.33" width="0.834ch" height="4.67" rx="1" fill="var(--green)"><title>Week of 2026-08-31: 97 commits</title></rect>
+<rect x="44.423ch" y="576.35" width="0.834ch" height="2.65" rx="1" fill="var(--green)"><title>Week of 2026-09-07: 55 commits</title></rect>
+<rect x="45.657ch" y="576.88" width="0.834ch" height="2.12" rx="1" fill="var(--green)"><title>Week of 2026-09-14: 44 commits</title></rect>
 <rect x="46.891ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-09-21: 14 commits</title></rect>
-<rect x="48.125ch" y="570.33" width="0.834ch" height="8.67" rx="1" fill="var(--green)"><title>Week of 2026-09-28: 178 commits</title></rect>
-<rect x="49.358ch" y="575.35" width="0.834ch" height="3.65" rx="1" fill="var(--green)"><title>Week of 2026-10-05: 75 commits</title></rect>
-<rect x="50.592ch" y="571.21" width="0.834ch" height="7.79" rx="1" fill="var(--green)"><title>Week of 2026-10-12: 160 commits</title></rect>
+<rect x="48.125ch" y="570.42" width="0.834ch" height="8.58" rx="1" fill="var(--green)"><title>Week of 2026-09-28: 178 commits</title></rect>
+<rect x="49.358ch" y="575.39" width="0.834ch" height="3.61" rx="1" fill="var(--green)"><title>Week of 2026-10-05: 75 commits</title></rect>
+<rect x="50.592ch" y="571.29" width="0.834ch" height="7.71" rx="1" fill="var(--green)"><title>Week of 2026-10-12: 160 commits</title></rect>
 <rect x="51.826ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-10-19: 13 commits</title></rect>
-<rect x="53.060ch" y="575.35" width="0.834ch" height="3.65" rx="1" fill="var(--green)"><title>Week of 2026-10-26: 75 commits</title></rect>
-<rect x="54.294ch" y="574.96" width="0.834ch" height="4.04" rx="1" fill="var(--green)"><title>Week of 2026-11-02: 83 commits</title></rect>
-<rect x="55.528ch" y="575.98" width="0.834ch" height="3.02" rx="1" fill="var(--green)"><title>Week of 2026-11-09: 62 commits</title></rect>
-<rect x="56.762ch" y="575.88" width="0.834ch" height="3.12" rx="1" fill="var(--green)"><title>Week of 2026-11-16: 64 commits</title></rect>
+<rect x="53.060ch" y="575.39" width="0.834ch" height="3.61" rx="1" fill="var(--green)"><title>Week of 2026-10-26: 75 commits</title></rect>
+<rect x="54.294ch" y="575.00" width="0.834ch" height="4.00" rx="1" fill="var(--green)"><title>Week of 2026-11-02: 83 commits</title></rect>
+<rect x="55.528ch" y="576.01" width="0.834ch" height="2.99" rx="1" fill="var(--green)"><title>Week of 2026-11-09: 62 commits</title></rect>
+<rect x="56.762ch" y="575.92" width="0.834ch" height="3.08" rx="1" fill="var(--green)"><title>Week of 2026-11-16: 64 commits</title></rect>
 <rect x="57.996ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-11-23: 23 commits</title></rect>
 <rect x="59.230ch" y="577.00" width="0.834ch" height="2.00" rx="1" fill="var(--green)"><title>Week of 2026-11-30: 24 commits</title></rect>
-<rect x="60.464ch" y="574.42" width="0.834ch" height="4.58" rx="1" fill="var(--green)"><title>Week of 2026-12-07: 94 commits</title></rect>
-<rect x="61.698ch" y="574.81" width="0.834ch" height="4.19" rx="1" fill="var(--green)"><title>Week of 2026-12-14: 86 commits</title></rect>
-<rect x="62.932ch" y="562.30" width="0.834ch" height="16.70" rx="1" fill="var(--green)"><title>Week of 2026-12-21: 343 commits</title></rect>
-<rect x="64.166ch" y="557.82" width="0.834ch" height="21.18" rx="1" fill="var(--green)"><title>Week of 2026-12-28: 435 commits</title></rect>
+<rect x="60.464ch" y="574.47" width="0.834ch" height="4.53" rx="1" fill="var(--green)"><title>Week of 2026-12-07: 94 commits</title></rect>
+<rect x="61.698ch" y="574.86" width="0.834ch" height="4.14" rx="1" fill="var(--green)"><title>Week of 2026-12-14: 86 commits</title></rect>
+<rect x="62.932ch" y="562.47" width="0.834ch" height="16.53" rx="1" fill="var(--green)"><title>Week of 2026-12-21: 343 commits</title></rect>
+<rect x="64.166ch" y="555.00" width="0.834ch" height="24.00" rx="1" fill="var(--green)"><title>Week of 2026-12-28: 498 commits</title></rect>
 </g>
 </g>
 </svg>
